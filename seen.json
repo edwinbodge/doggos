@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:29:25",
+ "updated": "2026-12-12T04:19:04",
  "first_seen": {
   "ACC Manhattan:01344a73-cdad-4428-b7b8-cf479b8eee8a": "2026-09-10",
   "ACC Manhattan:01e75d88-2b45-41ff-8ff1-6b95f4f3d66e": "2026-09-22",
@@ -402,6 +402,7 @@
   "ACC Manhattan:cfe3ba0a-8371-4e41-b3c6-81494394dfbb": "2026-09-10",
   "ACC Manhattan:d0f2effa-82a2-4149-b5e2-b456cc466a5b": "2026-09-10",
   "ACC Manhattan:d1ca960d-0058-49ba-8cc9-cfb1c3721735": "2026-09-10",
+  "ACC Manhattan:d2698449-254a-46be-bb18-109c9885021d": "2026-12-12",
   "ACC Manhattan:d2c4c0fd-f693-40df-b2b8-c1accac625c0": "2026-09-21",
   "ACC Manhattan:d423a422-1eb6-4512-840a-8274bcb29163": "2026-12-08",
   "ACC Manhattan:d4b591d8-5ba9-4861-b889-fd9b487e5aeb": "2026-11-16",
@@ -625,6 +626,7 @@
   "Hearts & Bones:HBR-A-123664": "2026-11-18",
   "Hearts & Bones:HBR-A-123666": "2026-11-16",
   "Hearts & Bones:HBR-A-123667": "2026-11-23",
+  "Hearts & Bones:HBR-A-123668": "2026-12-12",
   "Hearts & Bones:HBR-A-123671": "2026-11-19",
   "Hearts & Bones:HBR-A-123672": "2026-11-18",
   "Hearts & Bones:HBR-A-123676": "2026-11-24",
