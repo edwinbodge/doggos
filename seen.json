@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:31:32",
+ "updated": "2026-12-15T08:45:16",
  "first_seen": {
   "ACC Manhattan:01344a73-cdad-4428-b7b8-cf479b8eee8a": "2026-09-10",
   "ACC Manhattan:01e75d88-2b45-41ff-8ff1-6b95f4f3d66e": "2026-09-22",
@@ -165,6 +165,7 @@
   "ACC Manhattan:57fed75c-3555-40d8-859f-b5754608a1e5": "2026-09-10",
   "ACC Manhattan:58c698fa-b687-428c-8f92-f7cbf54b18ac": "2026-09-23",
   "ACC Manhattan:598c35b4-bbfe-4e81-8d55-3d1853a2e38a": "2026-09-10",
+  "ACC Manhattan:59c103ff-99b4-408d-9194-237726e5ea31": "2026-12-15",
   "ACC Manhattan:5a2f5670-1567-40f3-b76a-bffbb374aa09": "2026-09-24",
   "ACC Manhattan:5a6eaba7-4fb5-4efc-9b94-7daa26999ae5": "2026-11-10",
   "ACC Manhattan:5aa45107-9f1c-4ccc-b5b3-bbd3ced9bd1c": "2026-09-10",
@@ -427,7 +428,9 @@
   "ACC Manhattan:da6a59c8-0f79-4d46-af71-857c9e5daece": "2026-10-01",
   "ACC Manhattan:da9bd267-fdc4-4a40-bedd-a9c7152406ff": "2026-12-06",
   "ACC Manhattan:db19c2c6-6d68-4292-8df9-5cc374d7b204": "2026-10-29",
+  "ACC Manhattan:db600bd1-fa5a-4964-96c3-f8fa9fb52758": "2026-12-15",
   "ACC Manhattan:dbcc3215-e9aa-4b1a-ac45-9efaaa8dedd3": "2026-11-23",
+  "ACC Manhattan:dcd9231e-a1f5-4055-93e2-3c8c14e61c43": "2026-12-15",
   "ACC Manhattan:dd081ed2-9bef-4a02-8dab-83dd6841d583": "2026-10-24",
   "ACC Manhattan:dd21465a-48d5-40bb-93da-0ed5f09479c1": "2026-09-10",
   "ACC Manhattan:ddbd61ba-79d5-4edf-8cf2-87f6de4d6cea": "2026-10-18",
@@ -659,6 +662,7 @@
   "Hearts & Bones:HBR-A-123715": "2026-12-08",
   "Hearts & Bones:HBR-A-123732": "2026-12-08",
   "Hearts & Bones:HBR-A-123733": "2026-12-08",
+  "Hearts & Bones:HBR-A-123736": "2026-12-15",
   "Hearts & Bones:HBR-A-123737": "2026-12-08",
   "Hearts & Bones:HBR-A-123740": "2026-12-08",
   "Hearts & Bones:HBR-A-123741": "2026-12-08",
